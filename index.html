@@ -370,6 +370,14 @@ h1{font-size:clamp(27px,7.6vw,42px);margin-bottom:8px}
  <div class="dest"><a href="https://deapi.ai/lp/en/free-image-generation-api" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
  <a href="https://deapi.ai/lp/en/free-image-generation-api" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
 </article>
+<article class="resource" id="sambanova" data-kind="mixed" data-region="海外" data-keywords="SambaNova Cloud LPU gpt-oss-120b gemma-4-31B-it 免费层 API OpenAI 兼容 免卡争议 Preview" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Select models">部分模型免费</span></b> <span data-en="International">海外</span></div><h3><span data-en="SambaNova Cloud">SambaNova Cloud</span></h3>
+ <small><span data-en="Reviewed">政策核对</span> 2026-12-17</small></div>
+ <div class="terms"><p class="quota"><span data-en="Official rate-limit docs: the Free Tier applies when no payment method is linked; gpt-oss-120b and gemma-4-31B-it get 20 RPM / 20 RPD / 200K tokens per day each. The console plans page says the Free plan needs a payment method and purchased credits - contradiction; verify with a fresh account.">官方 rate-limit 文档：Free Tier 适用于未绑定支付方式的账号，gpt-oss-120b 与 gemma-4-31B-it 每模型 20 RPM / 20 RPD / 20万 Token/日；⚠️ 控制台 plans 页把 Free 档写作「Add a payment method and purchase credits to run your first requests」，与文档矛盾，以新号实测为准。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">美国企业级 LPU 推理平台。官方 rate-limit 文档列出免卡免费档（仅两款模型），控制台 plans 页却写 Free 档要绑卡购买额度——按更严格口径记录，新号实测前别当稳定免费层用。</p><p><span data-en="Sign up at cloud.sambanova.ai, compare the rate-limit docs with the console plans page, create an API key, then test whether the free tier really needs no card.">注册 cloud.sambanova.ai → 对照 rate-limit 文档与控制台 plans 页 → 创建 API Key → 小请求实测免费档是否真的免卡可用。</span></p><p lang="zh-CN">文档口径的免费档每模型 20 RPM / 20 RPD / 20万 Token/日；全部 SambaCloud 模型为 Preview 模型，仅供评估与开发实验、不得用于生产、可能随时下架。公开 GET /v1/models 免鉴权另列 GLM-5.3 与 MiniMax-M3.1-Flash（带 per-token 标价，属按量付费，不在免费档表内）。</p></details></div>
+ <div class="dest"><a href="https://cloud.sambanova.ai" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://docs.sambanova.ai/docs/en/models/rate-limits" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
 <!-- FREETOKEN_CARDS_END -->
 </div><p id="empty" role="status" hidden><span data-en="No matches. Reset filters and try a model name.">没有匹配项。重置筛选后，试试只输入模型名。</span></p>
 </section>

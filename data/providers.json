@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "policy": "公开官方政策核验 ≠ 账号亲测；checked 为逐条核验日期，旧条目不因目录新增而自动刷新",
   "providers": [
     {
@@ -418,6 +418,22 @@
       "tags": "deAPI image generation $5 credits card FLUX",
       "model": "Flux_2_Klein_4B_BF16",
       "scope": "绑卡后试用金"
+    },
+    {
+      "id": "sambanova",
+      "name": "SambaNova Cloud",
+      "kind": "mixed",
+      "region": "海外",
+      "quota": "官方 rate-limit 文档：Free Tier 适用于未绑定支付方式的账号，gpt-oss-120b 与 gemma-4-31B-it 每模型 20 RPM / 20 RPD / 20万 Token/日；⚠️ 控制台 plans 页把 Free 档写作「Add a payment method and purchase credits to run your first requests」，与文档矛盾，以新号实测为准。",
+      "summary": "美国企业级 LPU 推理平台。官方 rate-limit 文档列出免卡免费档（仅两款模型），控制台 plans 页却写 Free 档要绑卡购买额度——按更严格口径记录，新号实测前别当稳定免费层用。",
+      "steps": "注册 cloud.sambanova.ai → 对照 rate-limit 文档与控制台 plans 页 → 创建 API Key → 小请求实测免费档是否真的免卡可用。",
+      "limits": "文档口径的免费档每模型 20 RPM / 20 RPD / 20万 Token/日；全部 SambaCloud 模型为 Preview 模型，仅供评估与开发实验、不得用于生产、可能随时下架。公开 GET /v1/models 免鉴权另列 GLM-5.3 与 MiniMax-M3.1-Flash（带 per-token 标价，属按量付费，不在免费档表内）。",
+      "source": "https://docs.sambanova.ai/docs/en/models/rate-limits",
+      "portal": "https://cloud.sambanova.ai",
+      "verified": true,
+      "checked": "2026-12-17",
+      "tags": "SambaNova Cloud LPU gpt-oss-120b gemma-4-31B-it 免费层 API OpenAI 兼容 免卡争议 Preview",
+      "model": "gpt-oss-120b"
     }
   ]
 }

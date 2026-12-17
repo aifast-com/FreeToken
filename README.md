@@ -172,6 +172,7 @@
 | [Vercel AI Gateway Fish Audio](https://vercel.com/docs/ai-gateway) | 试用 / 限时权益 | AI Gateway 上 Fish Audio S3 Pro 与 Transcribe 2 Pro 免费至 2026-12-31；更新日志未写请求或字符上限。fish-audio/s3-pro-free 无延迟和可用性保证。 | [官方来源](https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free) | 2026-12-16 公开文档已核对 |
 | [Stability AI API](https://platform.stability.ai/) | 试用 / 新人额度 | 定价页写新账号从 25 免费 credits 开始，1 credit = $0.01；入门文档把这 25 credits 写在 Google 登录。未写失效日。 | [官方来源](https://docs.stability.ai/pricing) | 2026-12-16 公开文档已核对 |
 | [deAPI 图片生成](https://deapi.ai/lp/en/free-image-generation-api) | 试用 / 新人额度 | 落地页「免费账号包含」写明绑卡后 $5、30 天有效，免费账号每天最多 100 次图片请求、每分钟 3 次。同页开头又写注册即送 $5。 | [官方来源](https://deapi.ai/lp/en/free-image-generation-api) | 2026-12-16 公开文档已核对 |
+| [SambaNova Cloud](https://cloud.sambanova.ai) | 部分模型免费 | 官方 rate-limit 文档：Free Tier 适用于未绑定支付方式的账号，gpt-oss-120b 与 gemma-4-31B-it 每模型 20 RPM / 20 RPD / 20万 Token/日；⚠️ 控制台 plans 页把 Free 档写作「Add a payment method and purchase credits to run your first requests」，与文档矛盾，以新号实测为准。 | [官方来源](https://docs.sambanova.ai/docs/en/models/rate-limits) | 2026-12-17 公开文档已核对（控制台 plans 页口径不同，待新号实测） |
 <!-- FREETOKEN_TABLE_END -->
 
 > 数据解释：**官方免费层**＝官方公布的指定 API / 模型免费层；**试用**＝限额体验金或测试密钥；**按模型区分**＝有免费模型也有付费模型；**待复核**＝不能在缺乏现行公开证据时声称免费。详细的领取步骤、限制和搜索过滤请打开 [FreeToken 网站](https://aipmandy.github.io/FreeToken/)。
